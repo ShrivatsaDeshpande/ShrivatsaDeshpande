@@ -1,4 +1,4 @@
-<a href="https://www.shrivatsa.co.uk"><img src="assets/banner-orbit.jpg" alt="Breaking software, then defending it. Shrivatsa Deshpande, Security Engineer" width="100%"></a>
+<a href="https://www.shrivatsa.co.uk"><img src="assets/banner-teal.jpg" alt="Breaking software, then defending it. Shrivatsa Deshpande, Security Engineer" width="100%"></a>
 
 # Hi, I'm Shrivatsa
 
@@ -12,7 +12,7 @@ I have an MSc in Cyber Security (Software Security) with Distinction from the Un
 
 For my dissertation I attacked a simulated small satellite in NASA's NOS3 environment, then added defences light enough for its limited computing power.
 
-<a href="https://www.shrivatsa.co.uk/assets/docs/Shrivatsa_Deshpande_MSc_Dissertation.pdf"><img src="assets/results.svg" alt="Attacks that succeeded fell from 100% to 0% with defences. Telemetry during a flood attack rose from 0.30 to 0.92 Hz, where normal is 1.0 Hz. Processor use rose from 11.3% to 15.5%." width="100%"></a>
+<a href="https://www.shrivatsa.co.uk/assets/docs/Shrivatsa_Deshpande_MSc_Dissertation.pdf"><img src="assets/results-runs.svg" alt="Without defences, attacks succeeded in every run. With defences, all 50 repeat attacks were blocked, 10 each for command injection, command flooding, telemetry replay, supply-chain attack and command replay. GPS drift and jump spoofing were not part of the defended test. Telemetry during a flood rose from 0.30 to 0.92 Hz, where normal is 1.0 Hz, and processor use rose from 11.3% to 15.5%." width="100%"></a>
 
 The attacks covered command injection, GPS spoofing and a supply-chain compromise. **[Read the dissertation (PDF)](https://www.shrivatsa.co.uk/assets/docs/Shrivatsa_Deshpande_MSc_Dissertation.pdf)**
 
