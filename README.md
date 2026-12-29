@@ -1,4 +1,4 @@
-<a href="https://www.shrivatsa.co.uk"><img src="assets/banner.jpg" alt="Breaking software, then defending it. Shrivatsa Deshpande, Security Engineer" width="100%"></a>
+<a href="https://www.shrivatsa.co.uk"><img src="assets/banner-orbit.jpg" alt="Breaking software, then defending it. Shrivatsa Deshpande, Security Engineer" width="100%"></a>
 
 # Hi, I'm Shrivatsa
 
