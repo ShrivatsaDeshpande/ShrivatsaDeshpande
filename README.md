@@ -31,7 +31,7 @@ Code and internal details from my internships are confidential, so this is a sum
 
 | Role | What I did |
 |---|---|
-| **AI Intern, Pragmatic Techsoft**<br>Dec 2024 – Jun 2025 | Built AI tools for students, including the AI Viz Lab, plus Odoo ERP models. [Read the case study](https://github.com/ShrivatsaDeshpande/student-ai-tools) |
+| **AI Intern, Pragmatic Techsoft**<br>Dec 2024 – Jun 2025 | Built AI tools for students, including the AI Viz Lab, plus Odoo ERP models. [Read the case study](https://github.com/ShrivatsaDeshpande/student-ai-tools-case-study) |
 | **Cybersecurity Intern, The Red Users**<br>Aug – Sep 2024 | Found and resolved 15 web vulnerabilities, set up intrusion detection and handled incident response |
 | **Cybersecurity Intern, Intrainz Edu Tech**<br>Dec 2023 – Feb 2024 | Ran risk assessments, mitigated 15 critical risks and cut average incident response time to six hours |
 
